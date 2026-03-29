@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Christina 👋
 
-<!--
-**ChristinaMercyMathew/ChristinaMercyMathew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Engineer with 2+ years of experience building scalable systems using Kotlin, AWS, and distributed messaging.
 
-Here are some ideas to get you started:
+## 🚀 What I Work On
+- Distributed systems & microservices
+- Search systems (OpenSearch)
+- Observability & performance optimization
+- Event-driven architectures (Apache Pulsar)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+Kotlin | Java | Python  
+AWS (Lambda, CloudWatch, S3)  
+Spring Boot | GraphQL | REST APIs  
+MySQL | OpenSearch | Micrometer  
+
+## ⚡ Highlight Projects
+- AI-powered surveillance system (Computer Vision + ML)
+- Facial recognition with behavioral biometrics
+- Autonomous agricultural robot (Patent filed)
+
+## 📫 Connect with me
+- LinkedIn:  linkedin.com/in/christina-mercy-mathew 
+
